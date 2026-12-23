@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Services/" />
+  <Folder Name="/Services/TicketService/">
+    <Project Path="Services/TicketService/TicketService.API/TicketService.API.csproj" />
+    <Project Path="Services/TicketService/TicketService.Business/TicketService.Business.csproj" />
+    <Project Path="Services/TicketService/TicketService.DataAccess/TicketService.DataAccess.csproj" />
+    <Project Path="Services/TicketService/TicketService.Entities/TicketService.Entities.csproj" />
+  </Folder>
+</Solution>
