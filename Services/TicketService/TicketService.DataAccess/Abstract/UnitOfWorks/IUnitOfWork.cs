@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Text;
 using TicketService.DataAccess.Abstract.Repositories;
 
-namespace TicketService.DataAccess.Abstract.UnitOfWork
+namespace TicketService.DataAccess.Abstract.UnitOfWorks
 {
     public interface IUnitOfWork:IAsyncDisposable
     {
