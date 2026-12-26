@@ -12,6 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\TicketService.DataAccess\TicketService.DataAccess.csproj" />
     <ProjectReference Include="..\TicketService.Entities\TicketService.Entities.csproj" />
   </ItemGroup>
 
