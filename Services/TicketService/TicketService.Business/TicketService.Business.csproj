@@ -16,8 +16,4 @@
     <ProjectReference Include="..\TicketService.Entities\TicketService.Entities.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Features\Venues\Commands\" />
-  </ItemGroup>
-
 </Project>
