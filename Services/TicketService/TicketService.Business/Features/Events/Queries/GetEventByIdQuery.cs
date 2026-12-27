@@ -6,6 +6,6 @@ using TicketService.Business.DTOs;
 
 namespace TicketService.Business.Features.Events.Queries
 {
-    public record GetEventByIdQuery(Guid id) : IRequest<EventDto?>;
+    public record GetEventByIdQuery(Guid Id) : IRequest<EventDto?>;
     
 }
