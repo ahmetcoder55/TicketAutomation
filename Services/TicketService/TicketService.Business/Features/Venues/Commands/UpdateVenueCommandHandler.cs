@@ -20,7 +20,7 @@ namespace TicketService.Business.Features.Venues.Commands
 
         public async Task<bool> Handle(UpdateVenueCommand request, CancellationToken cancellationToken)
         {
-            var entity = await _unitOfWork.Venues.GetByIdAsync(request.Dto.Id, ct);
+            var entity = await _unitOfWork.Venues.GetByIdAsync(request.Dto.Id, cancellationToken);
             if (entity is null) return false;
 
             _mapper.Map(request.Dto, entity);
