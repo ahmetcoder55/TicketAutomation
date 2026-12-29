@@ -10,6 +10,7 @@ namespace TicketService.Business.Features.Events.Queries
 {
     public class GetAllEventsQueryHandler : IRequestHandler<GetAllEventsQuery, IReadOnlyList<EventDto>>
     {
+        //Dependeny Injection
         private readonly IUnitOfWork _unitOfWork;
         private readonly IMapper _mapper;
 
